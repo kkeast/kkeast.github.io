@@ -1,0 +1,82 @@
+# ============================================================
+#  PUBLICATIONS
+#  Add one entry per item, in any order — the site sorts by year
+#  (newest first) and groups them automatically:
+#    • type: peer-reviewed + first_author: true  -> "First Author"
+#    • type: peer-reviewed + first_author: false -> "Co-Author"
+#    • type: anything else (report, chapter, preprint, commentary)
+#                                               -> "Other Publications"
+#
+#  Template to copy (keep the two-space indents and the leading "- "):
+#
+#  - authors: "[Lastname] KA, Smith J, Lee M"
+#    title: "Title of the paper"
+#    journal: "Journal Name"
+#    year: 2026
+#    details: "12(3):45-67"          # optional: volume(issue):pages
+#    doi: "10.xxxx/xxxxx"            # optional: just the DOI, no https://
+#    url: ""                         # optional: link if there's no DOI
+#    type: peer-reviewed
+#    first_author: true
+#    note: "*Co-first author"        # optional: shown in small text
+# ============================================================
+
+- authors: "[Lastname] KA, Rivera P, Chen L, Okafor N"
+  title: "Neighborhood food environment and diet quality among SNAP participants: a longitudinal analysis"
+  journal: "American Journal of Clinical Nutrition"
+  year: 2025
+  details: "121(2):310-321"
+  doi: "10.0000/placeholder.2025.001"
+  type: peer-reviewed
+  first_author: true
+
+- authors: "[Lastname] KA, Patel S, Nguyen T"
+  title: "Ultra-processed food intake and cardiometabolic risk in young adults"
+  journal: "Public Health Nutrition"
+  year: 2023
+  details: "26(8):1650-1660"
+  doi: "10.0000/placeholder.2023.002"
+  type: peer-reviewed
+  first_author: true
+
+- authors: "Garcia M, [Lastname] KA, Brown D"
+  title: "Validity of a brief dietary screener in community health centers"
+  journal: "Journal of the Academy of Nutrition and Dietetics"
+  year: 2024
+  details: "124(5):600-612"
+  doi: "10.0000/placeholder.2024.003"
+  type: peer-reviewed
+  first_author: false
+
+- authors: "Smith J, Lee M, [Lastname] KA, et al."
+  title: "School meal standards and childhood obesity: a difference-in-differences evaluation"
+  journal: "JAMA Pediatrics"
+  year: 2022
+  details: "176(4):e215432"
+  doi: "10.0000/placeholder.2022.004"
+  type: peer-reviewed
+  first_author: false
+
+- authors: "Rivera P*, [Lastname] KA*, Chen L"
+  title: "Food insecurity and diet quality during pregnancy"
+  journal: "Nutrients"
+  year: 2025
+  details: "17(1):88"
+  doi: "10.0000/placeholder.2025.005"
+  type: peer-reviewed
+  first_author: false
+  note: "*Co-first authors"
+
+- authors: "[Lastname] KA"
+  title: "Strengthening nutrition standards in federal food assistance programs"
+  journal: "Policy brief, Center for Healthy Food Policy"
+  year: 2024
+  url: "https://example.org"
+  type: report
+
+- authors: "[Lastname] KA, Okafor N"
+  title: "Dietary patterns and inflammation: a systematic review and meta-analysis"
+  journal: "medRxiv (preprint)"
+  year: 2026
+  doi: "10.0000/placeholder.2026.007"
+  type: preprint

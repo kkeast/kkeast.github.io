@@ -1,0 +1,12 @@
+{%- comment -%} Renders one citation. Bolds the site owner's name. {%- endcomment -%}
+{%- assign authors = include.pub.authors -%}
+{%- assign me = site.author.citation_name -%}
+{%- assign bold = '<strong>' | append: me | append: '</strong>' -%}
+{%- assign authors = authors | replace: me, bold -%}
+<li class="pub">
+  {{ authors }} ({{ include.pub.year }}).
+  {% if include.pub.url %}<a href="{{ include.pub.url }}" target="_blank" rel="noopener">{{ include.pub.title }}</a>{% else %}{{ include.pub.title }}{% endif %}.
+  <em>{{ include.pub.journal }}</em>{% if include.pub.details %}, {{ include.pub.details }}{% endif %}.
+  {% if include.pub.doi %}<a class="doi" href="https://doi.org/{{ include.pub.doi }}" target="_blank" rel="noopener">doi:{{ include.pub.doi }}</a>{% endif %}
+  {% if include.pub.note %}<span class="pub-note">{{ include.pub.note }}</span>{% endif %}
+</li>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Font: set by "font:" in _config.yml (don't edit here). -->
+  <link href="https://fonts.googleapis.com/css2?family={{ site.font | replace: ' ', '+' }}:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  <style>:root { --font: "{{ site.font }}", system-ui, -apple-system, "Segoe UI", sans-serif; }</style>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>Home</a>
+        {% for item in site.nav %}
+        <a href="{{ item.url | relative_url }}" {% if page.url == item.url %}aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    {% if page.title and page.layout != 'home' and page.hide_title != true %}
+    <h1 class="page-title">{{ page.title }}</h1>
+    {% endif %}
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; {{ 'now' | date: '%Y' }} {{ site.author.name }}</span>
+    </div>
+  </footer>
+</body>
+</html>

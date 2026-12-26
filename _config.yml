@@ -1,0 +1,72 @@
+# ============================================================
+#  SITE SETTINGS — edit these values; everything else follows.
+#  (After editing this file, restart the local preview.)
+# ============================================================
+
+title: "Kelsey Kinderknecht East, PhD"
+description: "Public health nutrition researcher and educator"
+
+# Your details (used on the home page and footer)
+author:
+  name: "Kelsey Kinderknecht East"
+  # How your name appears in author lists on the Publications page —
+  # every exact match is shown in bold.
+  citation_name: "Kinderknect K"
+  position: "Postdoctoral Research Associate"
+  department: "Department of Behavioral and Social Sciences"
+  institution: "Brown University"
+  email: "kelsey_east@brown.edu"
+
+# Profile links (leave a value blank "" to hide that button)
+links:
+  google_scholar: "https://scholar.google.com/citations?user=uV391awAAAAJ"
+  orcid: "https://orcid.org/0000-0001-7899-0030"
+  linkedin: "https://www.linkedin.com/in/kelseykinderknechteast/"
+  nourish: "https://www.usenourish.com/providers/kelsey-kinderknecht-east"   # Nourish dietitian profile
+
+# Consulting contact (shown on the Consulting page)
+consulting:
+  available: true          # set to false to hide the "Available" banner
+  email: "kelsey@example.com"
+  calendar: ""             # optional booking link (e.g. Calendly); "" to hide
+
+# Font for the whole site — type any Google Fonts name exactly as written
+# on fonts.google.com. These free fonts are tested and support every
+# weight the site uses (extralight titles through bold labels):
+#   Mulish · Nunito Sans · Nunito · Plus Jakarta Sans · Manrope
+#   DM Sans · Work Sans · Source Sans 3 · Inter · Raleway
+#   Montserrat · Lexend
+# (Figtree, Lato and Open Sans will NOT work: they lack the lightest weight.)
+font: "Mulish"
+
+# Top navigation menu (order shown here = order on the site)
+nav:
+  - title: Research
+    url: /research/
+  - title: Publications
+    url: /publications/
+  - title: Teaching
+    url: /teaching/
+  - title: Consulting
+    url: /consulting/
+  - title: Clinical Practice
+    url: /clinical/
+  - title: CV
+    url: /cv/
+
+# ---- GitHub Pages addressing ----
+# If the repo is named <username>.github.io, leave baseurl as "".
+# If the repo has any other name (e.g. "website"), set baseurl: "/website"
+url: "https://kkeast.github.io"
+baseurl: ""
+
+# ---- Technical (no need to change) ----
+markdown: kramdown
+permalink: pretty
+plugins:
+  - jekyll-seo-tag
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

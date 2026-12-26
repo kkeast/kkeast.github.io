@@ -1,0 +1,44 @@
+# ============================================================
+#  COURSES — grouped on the page by "role", in the order the
+#  roles first appear in this file.
+#
+#  Template to copy:
+#
+#  - title: "Course Title"
+#    code: "NUTR 101"                 # optional
+#    role: "Instructor of Record"     # or "Guest Lecturer", "Teaching Assistant", etc.
+#    institution: "University Name"
+#    terms: "Fall 2024, Fall 2025"
+#    notes: "~120 students"           # optional
+# ============================================================
+
+- title: "Introduction to Public Health Nutrition"
+  code: "NUTR 210"
+  role: "Instructor of Record"
+  institution: "[University Name]"
+  terms: "Spring 2025, Spring 2026"
+  notes: "~60 undergraduates"
+
+- title: "Nutritional Epidemiology Methods"
+  code: "NUTR 520"
+  role: "Co-Instructor"
+  institution: "[University Name]"
+  terms: "Fall 2024"
+  notes: "Graduate seminar"
+
+- title: "Principles of Human Nutrition"
+  code: "NUTR 101"
+  role: "Teaching Assistant"
+  institution: "[Graduate Institution]"
+  terms: "Fall 2020, Fall 2021"
+
+- title: "Global Food Systems and Health"
+  code: "PH 340"
+  role: "Teaching Assistant"
+  institution: "[Graduate Institution]"
+  terms: "Spring 2022"
+
+- title: "Food Policy (guest lecture: SNAP and diet quality)"
+  role: "Guest Lecturer"
+  institution: "[University Name]"
+  terms: "2023, 2024, 2025"

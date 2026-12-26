@@ -1,0 +1,152 @@
+/* ==========================================================
+   Site styles. To change the color scheme, edit the variables
+   in :root below; everything else uses them.
+   ========================================================== */
+:root {
+  --accent: #1f6f5c;        /* main color: links, buttons, headings accents */
+  --accent-dark: #164f42;
+  --accent-light: #e8f2ef;
+  --text: #1f2933;
+  --muted: #5b6770;
+  --border: #e3e7ea;
+  --bg: #ffffff;
+  --bg-alt: #f7f8f6;
+  --max-width: 960px;
+  --radius: 8px;
+  /* The font (--font) is set by "font:" in _config.yml. */
+  /* Weights: 200 extralight · 400 regular · 500 medium · 600 semibold · 700 bold */
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--bg);
+  display: flex; flex-direction: column; min-height: 100vh;
+}
+main.wrap { flex: 1; padding-top: 2.5rem; padding-bottom: 4rem; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:hover { color: var(--accent-dark); }
+h1, h2, h3 { font-family: var(--font); line-height: 1.2; color: var(--text); }
+h2 { font-size: 1.5rem; font-weight: 600; margin: 2.5rem 0 1rem; padding-bottom: .35rem; border-bottom: 2px solid var(--accent-light); }
+h3 { font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; margin: 1.75rem 0 .75rem; color: var(--accent-dark); }
+.small { font-size: .9rem; color: var(--muted); }
+.lede { color: var(--muted); }
+
+.wrap { max-width: var(--max-width); margin: 0 auto; padding: 0 1.25rem; }
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 1rem; top: 1rem; background: #fff; padding: .5rem; z-index: 10; }
+
+/* ---------- Header / nav ---------- */
+.site-header { border-bottom: 1px solid var(--border); background: var(--bg); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1.5rem; padding-top: 1rem; padding-bottom: 1rem; }
+.site-title { font-weight: 600; font-size: 1.2rem; letter-spacing: .01em; color: var(--text); text-decoration: none; }
+.site-nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+.site-nav a { color: var(--muted); text-decoration: none; font-weight: 500; padding: .25rem 0; border-bottom: 2px solid transparent; }
+.site-nav a:hover { color: var(--accent); }
+.site-nav a[aria-current="page"] { color: var(--accent); border-bottom-color: var(--accent); }
+
+.page-title { font-size: 2.6rem; font-weight: 200; letter-spacing: -.01em; margin: 0 0 1.5rem; }
+
+/* ---------- Footer ---------- */
+.site-footer { border-top: 1px solid var(--border); background: var(--bg-alt); font-size: .9rem; color: var(--muted); }
+.footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; padding-top: 1.25rem; padding-bottom: 1.25rem; }
+
+/* ---------- Home ---------- */
+.hero { display: grid; grid-template-columns: 260px 1fr; gap: 2.5rem; align-items: start; }
+.headshot { width: 260px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); }
+.hero-text h1 { font-size: 2.6rem; font-weight: 600; letter-spacing: -.01em; margin: 0 0 .25rem; }
+.affiliation { color: var(--muted); margin: 0 0 1.25rem; font-size: 1.05rem; font-weight: 500; }
+
+.profile-links { list-style: none; padding: 0; margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: .6rem; }
+.profile-links a {
+  display: inline-flex; align-items: center; gap: .45rem;
+  padding: .45rem .9rem; border: 1px solid var(--border); border-radius: 999px;
+  text-decoration: none; font-weight: 500; font-size: .95rem; color: var(--text); background: var(--bg);
+  transition: border-color .15s, background .15s;
+}
+.profile-links a:hover { border-color: var(--accent); background: var(--accent-light); color: var(--accent-dark); }
+.profile-links svg { width: 18px; height: 18px; fill: var(--accent); }
+.profile-links svg[fill="none"] { fill: none; stroke: var(--accent); }
+
+/* ---------- Research ---------- */
+.aim { padding: 2rem 0; border-bottom: 1px solid var(--border); }
+.aim:last-of-type { border-bottom: 0; }
+.aim-body { display: grid; grid-template-columns: 2fr 3fr; gap: 2rem; align-items: start; }
+.aim-body img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); }
+.aim:nth-of-type(even) .aim-body { grid-template-columns: 3fr 2fr; }
+.aim:nth-of-type(even) .aim-body img { order: 2; }
+.aim-text h2 { margin-top: 0; border: 0; padding: 0; }
+.aim-text p { margin: 0 0 .75rem; }
+.aim-meta { margin: .6rem 0 0; font-size: .95rem; }
+.aim-meta .label { font-weight: 700; color: var(--accent-dark); margin-right: .25rem; }
+
+/* ---------- Publications ---------- */
+.pubs { padding-left: 2rem; }
+.pub { margin-bottom: .9rem; padding-left: .25rem; }
+.pub::marker { color: var(--muted); font-size: .9em; }
+.pub .doi { font-size: .9rem; word-break: break-all; }
+.pub-note { display: inline-block; font-size: .85rem; color: var(--muted); font-style: italic; }
+
+/* ---------- Teaching ---------- */
+.teaching-intro { display: grid; grid-template-columns: 2fr 3fr; gap: 2rem; align-items: start; }
+.teaching-intro img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); }
+.teaching-intro p { margin-top: 0; }
+.courses { list-style: none; padding: 0; margin: 0; }
+.courses li { padding: .6rem 0; border-bottom: 1px solid var(--border); display: flex; flex-direction: column; }
+.course-title { font-weight: 600; }
+.course-meta, .pub-note { font-weight: 400; }
+.course-meta { color: var(--muted); font-size: .95rem; }
+.testimonials { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+.testimonial { margin: 0; padding: 1.25rem 1.4rem; background: var(--accent-light); border-left: 4px solid var(--accent); border-radius: 0 var(--radius) var(--radius) 0; }
+.testimonial p { margin: 0 0 .75rem; font-style: italic; }
+.testimonial footer { font-size: .9rem; color: var(--muted); }
+
+/* ---------- CV ---------- */
+.cv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin-bottom: 1.5rem; }
+.button { display: inline-block; padding: .6rem 1.2rem; border-radius: var(--radius); background: var(--accent); color: #fff; font-weight: 600; text-decoration: none; border: 1px solid var(--accent); }
+.button:hover { background: var(--accent-dark); color: #fff; }
+.button-secondary { background: transparent; color: var(--accent); }
+.button-secondary:hover { background: var(--accent-light); color: var(--accent-dark); }
+.cv-embed { width: 100%; height: 85vh; min-height: 600px; border: 1px solid var(--border); border-radius: var(--radius); }
+
+.hero > *, .aim-body > *, .teaching-intro > * { min-width: 0; }
+
+/* ---------- Cards: status / client ---------- */
+.aim-text h2 { font-weight: 600; }
+.aim-client { margin: -.25rem 0 .75rem !important; color: var(--muted); font-weight: 500; font-size: .95rem; }
+.status { display: inline-block; margin-bottom: .5rem; padding: .1rem .6rem; border-radius: 999px; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; background: var(--border); color: var(--muted); }
+.status-ongoing { background: var(--accent-light); color: var(--accent-dark); }
+
+/* ---------- Consulting ---------- */
+.callout { margin-bottom: 1rem; padding: 2rem 2.25rem; border-radius: var(--radius); background: var(--accent); color: #fff; }
+.callout-eyebrow { margin: 0 0 .25rem; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; opacity: .85; }
+.callout-title { margin: 0 0 .75rem; padding: 0; border: 0; color: #fff; font-size: 1.75rem; font-weight: 200; }
+.callout p { max-width: 46rem; }
+.callout-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+.callout .button { background: #fff; color: var(--accent-dark); border-color: #fff; }
+.callout .button:hover { background: var(--accent-light); }
+.callout .button-secondary { background: transparent; color: #fff; }
+.callout .button-secondary:hover { background: rgba(255,255,255,.12); color: #fff; }
+.services ul { padding-left: 1.2rem; }
+.services li { margin-bottom: .4rem; }
+
+/* ---------- Clinical ---------- */
+.credentials { margin: 0 0 1rem; font-size: .9rem; font-weight: 600; letter-spacing: .02em; color: var(--accent-dark); }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 720px) {
+  main.wrap { padding-top: 1.5rem; }
+  .hero, .aim-body, .aim:nth-of-type(even) .aim-body, .teaching-intro { grid-template-columns: 1fr; }
+  .aim:nth-of-type(even) .aim-body img { order: 0; }
+  .headshot { width: 200px; }
+  .hero-text h1 { font-size: 1.9rem; }
+  .page-title { font-size: 2rem; }
+  .callout { padding: 1.5rem; }
+  .cv-embed { height: 70vh; min-height: 400px; }
+}

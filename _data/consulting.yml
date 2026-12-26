@@ -1,0 +1,52 @@
+# ============================================================
+#  CONSULTING PROJECTS — shown in this order (put ongoing first).
+#  Images go in assets/img/consulting/.
+#
+#  Template to copy:
+#
+#  - title: "Project title"
+#    status: "Ongoing"                  # or "Completed" (or leave out)
+#    client: "Client name · 2025–present"
+#    image: /assets/img/consulting/your-image.jpg
+#    image_alt: "Short description of the image"
+#    description: >
+#      A few sentences about the project and your role.
+#      Markdown allowed.
+#    media:                             # optional
+#      - label: "Report title"
+#        url: "https://..."
+# ============================================================
+
+- title: "Evaluation of a produce prescription program"
+  status: "Ongoing"
+  client: "[Regional Health System] · 2025–present"
+  image: /assets/img/consulting/project1.svg
+  image_alt: "Placeholder image of fresh produce"
+  description: >
+    Leading the outcome evaluation of a produce prescription program for
+    patients with diabetes. I designed the evaluation framework, selected
+    dietary and clinical outcome measures, and lead quarterly analyses for
+    the program team and funders.
+
+- title: "Nutrition standards for a statewide food bank network"
+  status: "Ongoing"
+  client: "[State Food Bank Association] · 2024–present"
+  image: /assets/img/consulting/project2.svg
+  image_alt: "Placeholder image of a food bank"
+  description: >
+    Advising on adoption of nutrition ranking guidelines across member food
+    banks, including inventory analysis, staff training, and monitoring
+    tools to track the healthfulness of distributed foods.
+
+- title: "Evidence review: sugar-sweetened beverage policies"
+  status: "Completed"
+  client: "[Public Health Foundation] · 2023"
+  image: /assets/img/consulting/project3.svg
+  image_alt: "Placeholder image representing beverage policy"
+  description: >
+    Produced a rapid evidence review and policy brief summarizing the effects
+    of beverage taxes and warning labels on purchasing and health outcomes,
+    used to inform municipal policy discussions.
+  media:
+    - label: "Policy brief (PDF)"
+      url: "https://example.org"

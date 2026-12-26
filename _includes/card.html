@@ -1,0 +1,26 @@
+{%- comment -%}
+  Image-beside-text card used on the Research and Consulting pages.
+  Optional fields: image, image_alt, status, client, media, support.
+{%- endcomment -%}
+{%- assign item = include.item -%}
+<article class="aim">
+  <div class="aim-body">
+    {% if item.image %}<img src="{{ item.image | relative_url }}" alt="{{ item.image_alt | default: item.title }}">{% endif %}
+    <div class="aim-text">
+      {% if item.status %}<span class="status status-{{ item.status | slugify }}">{{ item.status }}</span>{% endif %}
+      <h2>{{ item.title }}</h2>
+      {% if item.client %}<p class="aim-client">{{ item.client }}</p>{% endif %}
+      {{ item.description | markdownify }}
+    </div>
+  </div>
+  {% if item.media %}
+  <p class="aim-meta"><span class="label">Media:</span>
+    {% for m in item.media %}<a href="{{ m.url }}" target="_blank" rel="noopener">{{ m.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}
+  </p>
+  {% endif %}
+  {% if item.support %}
+  <p class="aim-meta"><span class="label">Support:</span>
+    {{ item.support | join: " · " }}
+  </p>
+  {% endif %}
+</article>
