@@ -123,19 +123,6 @@ h3 { font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spac
 .status { display: inline-block; margin-bottom: .5rem; padding: .1rem .6rem; border-radius: 999px; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; background: var(--border); color: var(--muted); }
 .status-ongoing { background: var(--accent-light); color: var(--accent-dark); }
 
-/* ---------- Consulting ---------- */
-.callout { margin-bottom: 1rem; padding: 2rem 2.25rem; border-radius: var(--radius); background: var(--accent); color: #fff; }
-.callout-eyebrow { margin: 0 0 .25rem; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; opacity: .85; }
-.callout-title { margin: 0 0 .75rem; padding: 0; border: 0; color: #fff; font-size: 1.75rem; font-weight: 200; }
-.callout p { max-width: 46rem; }
-.callout-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
-.callout .button { background: #fff; color: var(--accent-dark); border-color: #fff; }
-.callout .button:hover { background: var(--accent-light); }
-.callout .button-secondary { background: transparent; color: #fff; }
-.callout .button-secondary:hover { background: rgba(255,255,255,.12); color: #fff; }
-.services ul { padding-left: 1.2rem; }
-.services li { margin-bottom: .4rem; }
-
 /* ---------- Clinical ---------- */
 .credentials { margin: 0 0 1rem; font-size: .9rem; font-weight: 600; letter-spacing: .02em; color: var(--accent-dark); }
 
@@ -147,6 +134,5 @@ h3 { font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spac
   .headshot { width: 200px; }
   .hero-text h1 { font-size: 1.9rem; }
   .page-title { font-size: 2rem; }
-  .callout { padding: 1.5rem; }
   .cv-embed { height: 70vh; min-height: 400px; }
 }
