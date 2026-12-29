@@ -1,8 +1,15 @@
-{%- comment -%} Renders one citation. Bolds the site owner's name. {%- endcomment -%}
-{%- assign authors = include.pub.authors -%}
-{%- assign me = site.author.citation_name -%}
-{%- assign bold = '<strong>' | append: me | append: '</strong>' -%}
-{%- assign authors = authors | replace: me, bold -%}
+{%- comment -%}
+  Renders one citation. Each author that exactly matches a name in
+  site.author.citation_names (in _config.yml) is shown in bold.
+{%- endcomment -%}
+{%- assign names = include.pub.authors | split: ", " -%}
+{%- capture authors -%}
+  {%- for n in names -%}
+    {%- assign plain = n | remove: "*" -%}
+    {%- if site.author.citation_names contains plain -%}<strong>{{ n }}</strong>{%- else -%}{{ n }}{%- endif -%}
+    {%- unless forloop.last %}, {% endunless -%}
+  {%- endfor -%}
+{%- endcapture -%}
 <li class="pub">
   {{ authors }} ({{ include.pub.year }}).
   {% if include.pub.url %}<a href="{{ include.pub.url }}" target="_blank" rel="noopener">{{ include.pub.title }}</a>{% else %}{{ include.pub.title }}{% endif %}.

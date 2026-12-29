@@ -15,7 +15,6 @@ A simple website hosted free on GitHub Pages. You don't need to code: every page
 | Teaching intro + photo                 | `teaching.md`                                   |
 | Courses                                | `_data/courses.yml`                             |
 | Student testimonials                   | `_data/testimonials.yml`                        |
-| Consulting intro, services, availability banner | `consulting.md` (+ `consulting:` section in `_config.yml`) |
 | Consulting projects                    | `_data/consulting.yml`                          |
 | Clinical practice text and credentials | `clinical.md`                      |
 | Nourish profile link                   | `links: nourish:` in `_config.yml`              |
@@ -43,7 +42,7 @@ List them in any order. The page sorts each group by `year` (newest first) and g
 - `type: peer-reviewed` with `first_author: false` → **Co-Author**
 - any other `type` (`report`, `chapter`, `preprint`, `commentary`, …) → **Other Publications**
 
-Your name is bolded automatically wherever it matches `citation_name` in `_config.yml`. For co-first authorship, choose either group and add a `note:`.
+Your name is bolded automatically wherever an author exactly matches one of the `citation_names` in `_config.yml` (East KK, Kinderknecht KL, Kinderknecht K). Papers from the same year appear in the order they're listed in the file. For co-first authorship, choose either group and add a `note:`.
 
 ## Publishing on GitHub Pages (one-time setup)
 

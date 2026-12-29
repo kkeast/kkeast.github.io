@@ -9,7 +9,6 @@ updated: "December 2026"
 
 <div class="cv-actions">
   <a class="button" href="{{ page.pdf | relative_url }}" download>Download CV (PDF)</a>
-  <a class="button button-secondary" href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">Open in new tab</a>
   <span class="small">Last updated {{ page.updated }}</span>
 </div>
 

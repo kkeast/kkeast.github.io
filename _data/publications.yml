@@ -1,18 +1,24 @@
 # ============================================================
 #  PUBLICATIONS
-#  Add one entry per item, in any order — the site sorts by year
-#  (newest first) and groups them automatically:
+#  The page groups entries automatically:
 #    • type: peer-reviewed + first_author: true  -> "First Author"
 #    • type: peer-reviewed + first_author: false -> "Co-Author"
-#    • type: anything else (report, chapter, preprint, commentary)
-#                                               -> "Other Publications"
+#    • type: anything else (conference, abstract, report, chapter,
+#      preprint, commentary)                     -> "Other Publications"
+#  Each group is sorted by year, newest first. Papers from the same
+#  year appear in the order they are listed in this file, so put
+#  newer ones higher.
+#
+#  Your name is bolded automatically: write it exactly as one of the
+#  "citation_names" in _config.yml (East KK, Kinderknecht KL, Kinderknecht K).
+#  Separate authors with a comma and a space.
 #
 #  Template to copy (keep the two-space indents and the leading "- "):
 #
-#  - authors: "[Lastname] KA, Smith J, Lee M"
+#  - authors: "East KK, Smith J, Lee M"
 #    title: "Title of the paper"
 #    journal: "Journal Name"
-#    year: 2026
+#    year: 2027
 #    details: "12(3):45-67"          # optional: volume(issue):pages
 #    doi: "10.xxxx/xxxxx"            # optional: just the DOI, no https://
 #    url: ""                         # optional: link if there's no DOI
@@ -21,62 +27,105 @@
 #    note: "*Co-first author"        # optional: shown in small text
 # ============================================================
 
-- authors: "Fake KA, Rivera P, Chen L, Okafor N"
-  title: "Neighborhood food environment and diet quality among SNAP participants: a longitudinal analysis"
-  journal: "American Journal of Clinical Nutrition"
-  year: 2025
-  details: "121(2):310-321"
-  doi: "10.0000/placeholder.2025.001"
+# ---------- Peer-reviewed ----------
+
+- authors: "East KK, Caballero-Gonzalez A, Zimmer M, Ipince J, Kenney EL"
+  title: "Implementation challenges with the Child and Adult Care Food Program in family childcare homes: a qualitative study"
+  journal: "Current Developments in Nutrition"
+  year: 2026
+  details: "10(9):109518"
+  doi: "10.1016/j.cdnut.2026.109518"
   type: peer-reviewed
   first_author: true
 
-- authors: "[Lastname] KA, Patel S, Nguyen T"
-  title: "Ultra-processed food intake and cardiometabolic risk in young adults"
-  journal: "Public Health Nutrition"
-  year: 2023
-  details: "26(8):1650-1660"
-  doi: "10.0000/placeholder.2023.002"
+- authors: "Kinderknecht KL, Zimmer M, Mozaffarian R, Kenney EL"
+  title: "Contribution of meals and snacks provided through the Child and Adult Care Food Program on young children's total dietary intake"
+  journal: "Journal of the Academy of Nutrition and Dietetics"
+  year: 2026
+  details: "126(7):156321"
+  doi: "10.1016/j.jand.2026.156321"
   type: peer-reviewed
   first_author: true
 
-- authors: "Garcia M, [Lastname] KA, Brown D"
-  title: "Validity of a brief dietary screener in community health centers"
+- authors: "Kinderknecht KL, Rimm EB, Austin SB, Ramanadhan S, Lee MM, Kenney EL"
+  title: "Statewide universal school meals policies and food insecurity: difference-in-differences analysis"
+  journal: "Pediatrics"
+  year: 2026
+  details: "158(1):e2025073484"
+  doi: "10.1542/peds.2025-073484"
+  type: peer-reviewed
+  first_author: true
+
+- authors: "Devries S, Kinderknecht KL, Ginnings D, Aveling EL, Koh H, Solomon DA, Vise A, Hivert MF, Brooks JW, Willett W"
+  title: "Advancing nutrition education: Harvard medical student reflections on a scalable online course"
+  journal: "The American Journal of Medicine"
+  year: 2026
+  details: "139(4):420-426"
+  doi: "10.1016/j.amjmed.2025.12.031"
+  type: peer-reviewed
+  first_author: false
+
+- authors: "Kinderknecht KL, The NS, Slining MM"
+  title: "Whose plate is it? Awareness of MyPlate among US adults over time since implementation"
   journal: "Journal of the Academy of Nutrition and Dietetics"
   year: 2024
-  details: "124(5):600-612"
-  doi: "10.0000/placeholder.2024.003"
+  details: "124(9):1214-1221"
+  doi: "10.1016/j.jand.2024.03.011"
+  type: peer-reviewed
+  first_author: true
+
+- authors: "Kenney EL, Poole MK, Frost N, Kinderknecht K, Mozaffarian RS, Andreyeva T"
+  title: "How policy implementation shapes the impact of U.S. food assistance policies: the case study of the Child and Adult Care Food Program"
+  journal: "Frontiers in Health Services"
+  year: 2023
+  details: "3:1286050"
+  doi: "10.3389/frhs.2023.1286050"
   type: peer-reviewed
   first_author: false
 
-- authors: "Smith J, Lee M, [Lastname] KA, et al."
-  title: "School meal standards and childhood obesity: a difference-in-differences evaluation"
-  journal: "JAMA Pediatrics"
-  year: 2022
-  details: "176(4):e215432"
-  doi: "10.0000/placeholder.2022.004"
+- authors: "Poole MK, Lee RM, Kinderknecht KL, Kenney EL"
+  title: "De-implementing public health policies: a qualitative study of the process of implementing and then removing body mass index (BMI) report cards in Massachusetts public schools"
+  journal: "Implementation Science Communications"
+  year: 2023
+  details: "4(1):63"
+  doi: "10.1186/s43058-023-00443-1"
   type: peer-reviewed
   first_author: false
 
-- authors: "Rivera P*, [Lastname] KA*, Chen L"
-  title: "Food insecurity and diet quality during pregnancy"
-  journal: "Nutrients"
-  year: 2025
-  details: "17(1):88"
-  doi: "10.0000/placeholder.2025.005"
+- authors: "Kinderknecht K, Harris C, Jones-Smith J"
+  title: "Association of the Healthy, Hunger-Free Kids Act with dietary quality among children in the US National School Lunch Program"
+  journal: "JAMA"
+  year: 2020
+  details: "324(4):359-368"
+  doi: "10.1001/jama.2020.9517"
   type: peer-reviewed
-  first_author: false
-  note: "*Co-first authors"
+  first_author: true
 
-- authors: "[Lastname] KA"
-  title: "Strengthening nutrition standards in federal food assistance programs"
-  journal: "Policy brief, Center for Healthy Food Policy"
+# ---------- Other: conference presentations, abstracts, reports ----------
+
+- authors: "Caballero-Gonzalez A, Kinderknecht KL, Zimmer M, Norris J, Kenney E"
+  title: "Barriers and motivators in family childcare home providers to participate in the Child and Adult Care Food Program"
+  journal: "APHA 2024 Annual Meeting and Expo"
   year: 2024
-  url: "https://example.org"
-  type: report
+  type: conference
 
-- authors: "[Lastname] KA, Okafor N"
-  title: "Dietary patterns and inflammation: a systematic review and meta-analysis"
-  journal: "medRxiv (preprint)"
-  year: 2026
-  doi: "10.0000/placeholder.2026.007"
-  type: preprint
+- authors: "Kinderknecht KL, Zimmer M, Mozaffarian R, Kenney EL"
+  title: "Influence of meals and snacks provided through the Child and Adult Care Food Program (CACFP) on young children's total dietary intake"
+  journal: "Current Developments in Nutrition"
+  year: 2024
+  details: "8:102469"
+  doi: "10.1016/j.cdnut.2024.102469"
+  type: abstract
+  note: "Conference abstract"
+
+- authors: "Kinderknecht KL, Slining M"
+  title: "Whose plate is it: equity considerations of the reach of MyPlate"
+  journal: "APHA 2023 Annual Meeting and Expo"
+  year: 2023
+  type: conference
+
+- authors: "Kreis K, Zobrist S, Parker ME, Kinderknecht K, Perez ND, Ringler C"
+  title: "Cultured proteins: an analysis of the policy and regulatory environment in selected geographies"
+  journal: "PATH"
+  year: 2019
+  type: report

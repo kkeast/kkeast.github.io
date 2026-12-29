@@ -1,0 +1,8 @@
+{%- comment -%}
+  Lists publications newest year first. Within the same year, entries keep
+  the order they have in _data/publications.yml.
+{%- endcomment -%}
+{%- assign years = include.pubs | group_by: "year" | sort: "name" | reverse -%}
+<ol class="pubs" reversed>
+{% for y in years %}{% for pub in y.items %}{% include publication.html pub=pub %}{% endfor %}{% endfor %}
+</ol>

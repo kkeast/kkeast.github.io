@@ -9,9 +9,12 @@ description: "Public health nutrition researcher and educator"
 # Your details (used on the home page and footer)
 author:
   name: "Kelsey Kinderknecht East"
-  # How your name appears in author lists on the Publications page —
-  # every exact match is shown in bold.
-  citation_name: "Kinderknect K"
+  # How your name appears in author lists on the Publications page.
+  # Any author exactly matching one of these is shown in bold.
+  citation_names:
+    - "East KK"
+    - "Kinderknecht KL"
+    - "Kinderknecht K"
   position: "Postdoctoral Research Associate"
   department: "Department of Behavioral and Social Sciences"
   institution: "Brown University"
@@ -23,12 +26,6 @@ links:
   orcid: "https://orcid.org/0000-0001-7899-0030"
   linkedin: "https://www.linkedin.com/in/kelseykinderknechteast/"
   nourish: "https://www.usenourish.com/providers/kelsey-kinderknecht-east"   # Nourish dietitian profile
-
-# Consulting contact (shown on the Consulting page)
-consulting:
-  available: true          # set to false to hide the "Available" banner
-  email: "kelsey@example.com"
-  calendar: ""             # optional booking link (e.g. Calendly); "" to hide
 
 # Font for the whole site — type any Google Fonts name exactly as written
 # on fonts.google.com. These free fonts are tested and support every
