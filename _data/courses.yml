@@ -1,44 +1,95 @@
 # ============================================================
 #  COURSES — grouped on the page by "role", in the order the
-#  roles first appear in this file.
+#  roles first appear in this file. Within a role, courses appear
+#  in the order listed here (newest first).
 #
 #  Template to copy:
 #
 #  - title: "Course Title"
-#    code: "NUTR 101"                 # optional
-#    role: "Instructor of Record"     # or "Guest Lecturer", "Teaching Assistant", etc.
+#    code: "NUT 101"                  # optional
+#    role: "Co-Instructor"            # or "Teaching Assistant", "Guest Lecturer", etc.
 #    institution: "University Name"
 #    terms: "Fall 2024, Fall 2025"
-#    notes: "~120 students"           # optional
+#    notes: "Instructor: Name, PhD"   # optional
 # ============================================================
 
-- title: "Introduction to Public Health Nutrition"
-  code: "NUTR 210"
-  role: "Instructor of Record"
-  institution: "[University Name]"
-  terms: "Spring 2025, Spring 2026"
-  notes: "~60 undergraduates"
+# ---------- Instructor ----------
 
-- title: "Nutritional Epidemiology Methods"
-  code: "NUTR 520"
+- title: "Nutrition Science Translation and Applications"
+  code: "NUT 213"
   role: "Co-Instructor"
-  institution: "[University Name]"
-  terms: "Fall 2024"
-  notes: "Graduate seminar"
+  institution: "Harvard T.H. Chan School of Public Health"
+  terms: "Spring 2024, Spring 2025"
+  notes: "Co-Instructor: Aviva Musicus, ScD"
 
-- title: "Principles of Human Nutrition"
-  code: "NUTR 101"
+- title: "Fundamentals of Nutrition"
+  code: "HSC 315"
+  role: "Co-Instructor"
+  institution: "Furman University"
+  terms: "Spring 2021"
+  notes: "Adjunct Teaching Professor · Co-Instructor: Natalie The, PhD, MPH"
+
+# ---------- Teaching Assistant ----------
+
+- title: "Qualitative Methods in Health Research"
+  code: "DRPH 200"
   role: "Teaching Assistant"
-  institution: "[Graduate Institution]"
-  terms: "Fall 2020, Fall 2021"
+  institution: "Harvard T.H. Chan School of Public Health"
+  terms: "Fall 2023, Fall 2024, Fall 2025"
+  notes: "Instructor: Emmilie Aveling, PhD, MPhil"
 
-- title: "Global Food Systems and Health"
-  code: "PH 340"
+- title: "Introduction to Dissemination and Implementation Science"
+  code: "SBS 210"
   role: "Teaching Assistant"
-  institution: "[Graduate Institution]"
-  terms: "Spring 2022"
+  institution: "Harvard T.H. Chan School of Public Health"
+  terms: "Spring 2024"
+  notes: "Instructor: Shoba Ramanadhan, ScD"
 
-- title: "Food Policy (guest lecture: SNAP and diet quality)"
+- title: "Designing and Evaluating Behavioral Interventions"
+  code: "NUT 232"
+  role: "Teaching Assistant"
+  institution: "Harvard T.H. Chan School of Public Health"
+  terms: "Fall 2023"
+  notes: "Instructors: Erica Kenney, ScD, MPH & Juliana Cohen, ScD, MPH"
+
+- title: "Nutrition Science Translation and Applications"
+  code: "NUT 213"
+  role: "Teaching Assistant"
+  institution: "Harvard T.H. Chan School of Public Health"
+  terms: "Spring 2023"
+  notes: "Instructors: Meir Stampfer, DrPH & Aviva Musicus, ScD"
+
+- title: "The Psychology of Eating"
+  code: "PSYC S-1470"
+  role: "Teaching Assistant"
+  institution: "Harvard University"
+  terms: "Summer 2022, Summer 2023"
+  notes: "Instructor: Adam Wenzel, PhD"
+
+- title: "Survey of Advanced Nutrition"
+  code: "NUTRITION 511"
+  role: "Teaching Assistant"
+  institution: "University of Washington School of Public Health"
+  terms: "Fall 2019"
+  notes: "Instructor: Cristen Harris, PhD, RDN"
+
+- title: "Food Systems: Harvest to Health"
+  code: "NUTRITION 302"
+  role: "Teaching Assistant"
+  institution: "University of Washington School of Public Health"
+  terms: "Fall 2019"
+  notes: "Instructor: Jennifer Otten, PhD, RDN"
+
+- title: "Nutrition for Today"
+  code: "NUTRITION 200"
+  role: "Teaching Assistant"
+  institution: "University of Washington School of Public Health"
+  terms: "Spring 2019"
+  notes: "Instructors: Elizabeth Kirk, PhD, RDN & Melissa Gunnarson, MS, RDN"
+
+# ---------- Guest Lectures ----------
+
+- title: "Public Health Nutrition (guest lecture: More than Nutrition: Considering Potential Unintended Harms in Public Health Nutrition)"
   role: "Guest Lecturer"
-  institution: "[University Name]"
-  terms: "2023, 2024, 2025"
+  institution: "Brown University School of Public Health"
+  terms: "November 2023"
