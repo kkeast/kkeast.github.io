@@ -17,24 +17,24 @@
 #      - "Funder, Grant Name (Grant #)"
 # ============================================================
 
-- title: "Food environments and diet quality"
+- title: "Effectiveness of food assistance programs"
   image: /assets/img/research/aim1.svg
   image_alt: "Placeholder image of a neighborhood food environment"
   description: >
-    How do the stores, restaurants, and food outlets near where people live
-    shape what they eat? This work links geocoded food environment data with
-    dietary assessments from large cohorts to identify which features of
-    neighborhoods matter most for diet quality — and for whom.
+    Programs like SNAP, WIC, and school meals reach millions of people. Using
+    natural experiments and quasi-experimental methods, I evaluate how changes
+    to these programs affect food security, diet quality, and health, with
+    the goal of informing evidence-based policy.
   media:
-    - label: "The Conversation: Why your zip code shapes your plate"
-      url: "https://example.org"
-    - label: "Local Public Radio interview"
-      url: "https://example.org"
+    - label: "Last Week Tonight with John Oliver: School Lunch episode (background)"
+      url: "https://www.youtube.com/watch?v=-YypArYDcjA"
+    - label: "UPI news coverage"
+      url: "https://www.upi.com/Health_News/2020/07/28/School-lunch-program-changes-improved-childrens-diets/1501595942953/"
   support:
     - "NIH/NHLBI F32 Postdoctoral Fellowship (F32HL000000)"
     - "University Seed Grant"
 
-- title: "Evaluating food assistance policy"
+- title: "Implementation of food assistance programs"
   image: /assets/img/research/aim2.svg
   image_alt: "Placeholder image representing food assistance programs"
   description: >
@@ -48,7 +48,7 @@
   support:
     - "USDA National Institute of Food and Agriculture (2024-00000)"
 
-- title: "Nutrition and cardiometabolic health across the life course"
+- title: "What other factors influence diet quality and food security?"
   image: /assets/img/research/aim3.svg
   image_alt: "Placeholder image representing cardiometabolic health"
   description: >

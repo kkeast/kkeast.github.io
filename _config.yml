@@ -3,8 +3,8 @@
 #  (After editing this file, restart the local preview.)
 # ============================================================
 
-title: "Kelsey Kinderknecht East, PhD"
-description: "Public health nutrition researcher and educator"
+title: "Kelsey Kinderknecht East, PhD, MPH, RDN"
+description: "Interdisciplinary public health nutrition researcher and educator"
 
 # Your details (used on the home page and footer)
 author:
@@ -17,7 +17,7 @@ author:
     - "Kinderknecht K"
   position: "Postdoctoral Research Associate"
   department: "Department of Behavioral and Social Sciences"
-  institution: "Brown University"
+  institution: "Brown University School of Public Health"
   email: "kelsey_east@brown.edu"
 
 # Profile links (leave a value blank "" to hide that button)
