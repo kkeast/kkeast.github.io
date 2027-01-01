@@ -17,11 +17,11 @@
 #      - "Funder, Grant Name (Grant #)"
 # ============================================================
 
-- title: "Effectiveness of food assistance programs"
-  image: /assets/img/research/aim1.svg
-  image_alt: "Placeholder image of a neighborhood food environment"
+- title: "How food assistance programs affect health"
+  image: /assets/img/research/highlinepublicschools-lunch.jpg
+  image_alt: "School lunch tray with rice and beans, chicken, spinach, lime wedges, and an orange"
   description: >
-    Programs like SNAP, WIC, and school meals reach millions of people. Using
+    Programs like school meals, early childcare meals and snacks, SNAP, and WIC reach millions of people. Using
     natural experiments and quasi-experimental methods, I evaluate how changes
     to these programs affect food security, diet quality, and health, with
     the goal of informing evidence-based policy.
@@ -31,30 +31,19 @@
     - label: "UPI news coverage"
       url: "https://www.upi.com/Health_News/2020/07/28/School-lunch-program-changes-improved-childrens-diets/1501595942953/"
   support:
-    - "NIH/NHLBI F32 Postdoctoral Fellowship (F32HL000000)"
-    - "University Seed Grant"
+    - "US HRSA Partners in Excellence for Training in MCH Nutrition (T79MC00013)"
 
-- title: "Implementation of food assistance programs"
-  image: /assets/img/research/aim2.svg
-  image_alt: "Placeholder image representing food assistance programs"
+- title: "How food assistance programs are implemented for greater reach and effectiveness"
+  image: /assets/img/research/IMG_0864.jpeg
+  image_alt: "Fresh produce displayed in cafeteria serving containers"
   description: >
-    Programs like SNAP, WIC, and school meals reach millions of people. Using
-    natural experiments and quasi-experimental methods, I evaluate how changes
-    to these programs affect food security, diet quality, and health, with
-    the goal of informing evidence-based policy.
-  media:
-    - label: "Health Affairs Blog: Lessons from school meal standards"
-      url: "https://example.org"
-  support:
-    - "USDA National Institute of Food and Agriculture (2024-00000)"
+    Programs do not automatically achieve their intended outcomes. Using qualitative and mixed-methods approaches, I study the barriers and facilitators to successful implementation, including administrative processes, provider practices, and participant experiences, to inform strategies that improve program reach and effectiveness.
 
-- title: "What other factors influence diet quality and food security?"
-  image: /assets/img/research/aim3.svg
-  image_alt: "Placeholder image representing cardiometabolic health"
+
+- title: "How social and emotional factors influence eating behaviors, diet quality, and health"
+  image: /assets/img/research/IMG_8429.jpeg
+  image_alt: "Hands surrounding a bunch of fresh carrots"
   description: >
-    From pregnancy through adulthood, diet influences risk of obesity,
-    diabetes, and cardiovascular disease. I study how dietary patterns,
-    including ultra-processed food intake, relate to cardiometabolic risk,
-    and how food insecurity compounds these risks.
+    Additional factors beyond education, access, and affordability influence eating behaviors and diet quality. I explore how the sociocultural context around food, including potential unintended consequences of other interventions, shape dietary behaviors and health outcomes.
   support:
-    - "American Heart Association Career Development Award (00CDA000000)"
+    - "Strategic Training Initiative for the Prevention of Eating Disorders Initiative (STRIPED), Harvard T.H. Chan School of Public Health"

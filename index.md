@@ -14,9 +14,19 @@ photo: /assets/img/headshot.jpg
 <div markdown="1">
 <!-- ✏️ EDIT YOUR BIO BELOW (normal Markdown) -->
 
-I am an interdisciplinary social scientist and public health nutrition researcher working at the intersection of **nutritional epidemiology** and **public health nutrition**. My research examines how food environments, food assistance programs, and diet quality shape cardiometabolic health across the life course, with a focus on reducing nutrition-related health inequities.
+I am an interdisciplinary **public health nutrition researcher**, **social scientist**, and **registered dietitian nutritionist**. 
 
-I use large cohort studies, community-engaged methods, and policy evaluation to generate evidence that informs programs and policy. I also teach courses in nutrition science and public health, and mentor students from diverse backgrounds.
+My research generates actionable evidence to shape policies and programs to improve diet quality, food security, and eating behaviors across the lifecourse. My goal is to advance the cardiometabolic health, mental health, and overall well-being of children and families.
+
+I use quantitative, qualitative, and mixed-methods approaches while collaborating with communities and practitioners. In the classroom, I teach courses in nutrition science, public health, and research methods.
+
+---
+
+**PhD**, Population Health Sciences, Harvard T.H. Chan School of Public Health
+**MPH**, Public Health Nutrition, University of Washington
+<br> **RDN**, University of Washington
+<br> **BS**, Health Sciences, Furman University
+
 
 <!-- ✏️ END OF BIO -->
 </div>

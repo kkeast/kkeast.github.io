@@ -5,7 +5,12 @@
 {%- assign item = include.item -%}
 <article class="aim">
   <div class="aim-body">
-    {% if item.image %}<img src="{{ item.image | relative_url }}" alt="{{ item.image_alt | default: item.title }}">{% endif %}
+    {% if item.image %}
+    <div class="aim-image{% if item.image_right %} image-right{% endif %}">
+      <img class="{% if item.image_fit == 'contain' %}image-fit-contain{% endif %}" src="{{ item.image | relative_url }}" alt="{{ item.image_alt | default: item.title }}">
+      {% if item.image_source %}<p class="image-source">Source: {{ item.image_source }}</p>{% endif %}
+    </div>
+    {% endif %}
     <div class="aim-text">
       {% if item.status %}<span class="status status-{{ item.status | slugify }}">{{ item.status }}</span>{% endif %}
       <h2>{{ item.title }}</h2>
@@ -14,7 +19,7 @@
     </div>
   </div>
   {% if item.media %}
-  <p class="aim-meta"><span class="label">Media:</span>
+  <p class="aim-meta"><span class="label">{{ item.media_label | default: "Media" }}:</span>
     {% for m in item.media %}<a href="{{ m.url }}" target="_blank" rel="noopener">{{ m.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}
   </p>
   {% endif %}

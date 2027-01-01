@@ -1,6 +1,7 @@
 # ============================================================
 #  PUBLICATIONS
 #  The page groups entries automatically:
+#    • type: submitted                            -> "Under Review Publications"
 #    • type: peer-reviewed + first_author: true  -> "First Author"
 #    • type: peer-reviewed + first_author: false -> "Co-Author"
 #    • type: anything else (conference, abstract, report, chapter,
@@ -26,6 +27,23 @@
 #    first_author: true
 #    note: "*Co-first author"        # optional: shown in small text
 # ============================================================
+
+# ---------- Under Review ----------
+
+- authors: "East KK, Kenney EL, Austin SB, Rimm EB, Ramanadhan S, Blomquist KB"
+  title: "Disordered eating behaviors among undergraduate students across the college experience: A longitudinal analysis"
+  year: 2026
+  details: "Submitted October 2026"
+  type: submitted
+  first_author: true
+
+- authors: "East KK, Poole MK, Tucker K, Zaballa Lasso C, Austin SB, Rimm EB, Ramanadhan S, Kenney EL"
+  title: "'Just doing our best over here:' a qualitative study exploring the complex process parents navigate while feeding children"
+  year: 2026
+  details: "Submitted October 2026"
+  type: submitted
+  first_author: true
+
 
 # ---------- Peer-reviewed ----------
 

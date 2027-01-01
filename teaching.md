@@ -1,16 +1,11 @@
 ---
 layout: default
 title: Teaching
-photo: /assets/img/teaching.svg
-photo_alt: "Kelsey teaching a nutrition seminar"
 ---
 
-<div class="teaching-intro">
-  <img src="{{ page.photo | relative_url }}" alt="{{ page.photo_alt }}">
-  <div markdown="1">
+<div markdown="1">
 <!-- ✏️ Teaching philosophy / intro (Markdown) -->
-I teach nutrition as a science that lives in communities. My courses connect core nutrition and epidemiologic methods to real-world public health problems, using case studies, data from national surveys, and partnerships with local organizations. I aim to build an inclusive classroom where students from all backgrounds can see themselves as future nutrition scientists and practitioners.
-  </div>
+I teach courses in nutrition, public health, and research methods. My teaching philosophy is grounded in pedagogical theory and shaped by personal and professional experiences. In the classroom, I work to create an environment in which students: 1) are actively engaged and curious about the study of nutrition, food systems, and public health while developing transferable and applied skills; and 2) experience a collaborative, safe and inclusive classroom suited for all learning styles, backgrounds, and identities.
 </div>
 
 <h2>Courses Taught</h2>

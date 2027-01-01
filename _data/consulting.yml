@@ -17,36 +17,73 @@
 #        url: "https://..."
 # ============================================================
 
-- title: "Evaluation of a produce prescription program"
-  status: "Ongoing"
-  client: "[Regional Health System] · 2025–present"
-  image: /assets/img/consulting/project1.svg
-  image_alt: "Placeholder image of fresh produce"
-  description: >
-    Leading the outcome evaluation of a produce prescription program for
-    patients with diabetes. I designed the evaluation framework, selected
-    dietary and clinical outcome measures, and lead quarterly analyses for
-    the program team and funders.
-
-- title: "Nutrition standards for a statewide food bank network"
-  status: "Ongoing"
-  client: "[State Food Bank Association] · 2024–present"
-  image: /assets/img/consulting/project2.svg
-  image_alt: "Placeholder image of a food bank"
-  description: >
-    Advising on adoption of nutrition ranking guidelines across member food
-    banks, including inventory analysis, staff training, and monitoring
-    tools to track the healthfulness of distributed foods.
-
-- title: "Evidence review: sugar-sweetened beverage policies"
+- title: "Dutchess County Community Food Security Assessment Final Report"
   status: "Completed"
-  client: "[Public Health Foundation] · 2023"
-  image: /assets/img/consulting/project3.svg
-  image_alt: "Placeholder image representing beverage policy"
+  client: "Dutchess County, New York's Department of Community and Family Services · 2025"
+  image: /assets/img/consulting/dutchess-county-cover.jpg
+  image_alt: "Full front cover of the Dutchess County Community Food Security Assessment Final Report"
+  media_label: "Report"
   description: >
-    Produced a rapid evidence review and policy brief summarizing the effects
-    of beverage taxes and warning labels on purchasing and health outcomes,
-    used to inform municipal policy discussions.
+    Collaborated with Amy Haynes LLC to co-author this report, which presents an outside perspective on the needs and opportunities related to
+    food insecurity in Dutchess County, New York. The findings of the report will help inform
+    and guide the Dutchess County Food Council in developing a comprehensive strategy and plan to
+    increase food security in Dutchess County.
   media:
-    - label: "Policy brief (PDF)"
-      url: "https://example.org"
+    - label: "Dutchess County Community Food Security Assessment Final Report (PDF)"
+      url: "https://www.dutchessny.gov/Departments/County-Executive/Docs/Community-Food-Insecurity-Report-Updated-2-6-Rev.pdf"
+
+- title: "Prioritizing Health Equity Briefs"
+  status: "Completed"
+  client: "Feeding America · 2024"
+  image: /assets/img/consulting/feeding-america.png
+  image_alt: "Feeding America logo"
+  image_fit: contain
+  media_label: "Briefs"
+  description: >
+    Authored Feeding America's Prioritizing Health Equity Briefs, a series of
+    13 briefs examining social determinants of health and the health and
+    nutrition needs of priority populations. The briefs connect health equity,
+    food insecurity, and the role of the charitable food system.
+  media:
+    - label: "Social Determinants of Health"
+      url: "https://www.feedingamerica.org/sites/default/files/2024-09/FA_HealthEQ_SocDeter_d2.pdf"
+    - label: "Child Health and Nutrition"
+      url: "https://www.feedingamerica.org/sites/default/files/2024-09/FA_HealthEQ_AHG_2024_f.pdf"
+    - label: "Colorectal Cancer"
+      url: "https://www.feedingamerica.org/sites/default/files/2024-09/FA_HealthEQ_CCA_2024_f.pdf"
+    - label: "Diabetes"
+      url: "https://www.feedingamerica.org/sites/default/files/2024-09/FA_HealthEQ_ADCES_2024_f.pdf"
+    - label: "Epilepsy"
+      url: "https://www.feedingamerica.org/sites/default/files/2024-09/FA_HealthEQ_EF_2024_f.pdf"
+    - label: "Heart Disease"
+      url: "https://www.feedingamerica.org/sites/default/files/2024-09/FA_HealthEQ_Heart%20Dis_2024_f.pdf"
+    - label: "Maternal Health"
+      url: "https://www.feedingamerica.org/sites/default/files/2024-09/FA_HealthEQ_MOD_2024_f.pdf"
+    - label: "Mental Health"
+      url: "https://www.feedingamerica.org/sites/default/files/2024-09/FA_HealthEQ_MHA_2024_f.pdf"
+    - label: "Asian Americans and Pacific Islanders"
+      url: "https://www.feedingamerica.org/sites/default/files/2024-09/FA_HealthEQ_AAPI_2024_f.pdf"
+    - label: "Black Community"
+      url: "https://www.feedingamerica.org/sites/default/files/2024-09/FA_HealthEQ_BlackAmer_2024_f.pdf"
+    - label: "Latinos"
+      url: "https://www.feedingamerica.org/sites/default/files/2024-09/FA_HealthEQ_Latinix_2024_f.pdf"
+    - label: "Native Americans"
+      url: "https://www.feedingamerica.org/sites/default/files/2024-09/FA_HealthEQ_Native_2024_f.pdf"
+    - label: "Older Adults"
+      url: "https://www.feedingamerica.org/sites/default/files/2024-09/FA_HealthEQ_OlderAdults_2024_f.pdf"
+
+- title: "Nutrition education evidence review"
+  status: "Completed"
+  client: "Feeding America · 2023"
+  image: /assets/img/consulting/nutrition-education-evidence-review.jpg
+  image_alt: "Two people preparing food together during a nutrition education activity"
+  image_source: "Feeding America"
+  media_label: "Evidence review"
+  description: >
+    Served as a lead contributor to an evidence review examining nutrition
+    education interventions for people experiencing food insecurity. The
+    review used the RE-AIM framework and an equity lens to summarize evidence
+    on reach, implementation, adoption, effectiveness, maintenance, and equity.
+  media:
+    - label: "Key Considerations for Nutrition Education Programs and Interventions for Individuals Experiencing Food Insecurity (PDF)"
+      url: "https://www.feedingamerica.org/sites/default/files/2023-07/Nutrition-Education-Evidence-Review-_f-1.pdf"

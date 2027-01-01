@@ -4,12 +4,10 @@ title: Curriculum Vitae
 permalink: /cv/
 # ✏️ To update: replace assets/cv.pdf with your new file (same name) and change this date.
 pdf: /assets/cv.pdf
-updated: "December 2026"
 ---
 
 <div class="cv-actions">
   <a class="button" href="{{ page.pdf | relative_url }}" download>Download CV (PDF)</a>
-  <span class="small">Last updated {{ page.updated }}</span>
 </div>
 
 <object class="cv-embed" data="{{ page.pdf | relative_url }}#view=FitH" type="application/pdf">

@@ -51,7 +51,25 @@ h3 { font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spac
 .site-nav a:hover { color: var(--accent); }
 .site-nav a[aria-current="page"] { color: var(--accent); border-bottom-color: var(--accent); }
 
-.page-title { font-size: 2.6rem; font-weight: 200; letter-spacing: -.01em; margin: 0 0 1.5rem; }
+.page-title {
+  position: relative;
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -.035em;
+  line-height: 1.05;
+  margin: 0 0 2rem;
+  padding-bottom: .75rem;
+}
+.page-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 3.5rem;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--accent);
+}
 
 /* ---------- Footer ---------- */
 .site-footer { border-top: 1px solid var(--border); background: var(--bg-alt); font-size: .9rem; color: var(--muted); }
@@ -62,6 +80,27 @@ h3 { font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spac
 .headshot { width: 260px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); }
 .hero-text h1 { font-size: 2.6rem; font-weight: 600; letter-spacing: -.01em; margin: 0 0 .25rem; }
 .affiliation { color: var(--muted); margin: 0 0 1.25rem; font-size: 1.05rem; font-weight: 500; }
+.hero-text .affiliation { position: relative; margin-bottom: 1.75rem; padding-bottom: 1.25rem; }
+.hero-text .affiliation::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 3.5rem;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+.hero-text hr {
+  border: 0;
+  border-top: 1px solid var(--accent);
+  margin: 1.5rem 0;
+}
+.research-divider {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 1.5rem 0;
+}
 
 .profile-links { list-style: none; padding: 0; margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: .6rem; }
 .profile-links a {
@@ -76,11 +115,12 @@ h3 { font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spac
 
 /* ---------- Research ---------- */
 .aim { padding: 2rem 0; border-bottom: 1px solid var(--border); }
+.aim:first-of-type { padding-top: 0; }
 .aim:last-of-type { border-bottom: 0; }
 .aim-body { display: grid; grid-template-columns: 2fr 3fr; gap: 2rem; align-items: start; }
 .aim-body img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); }
-.aim:nth-of-type(even) .aim-body { grid-template-columns: 3fr 2fr; }
-.aim:nth-of-type(even) .aim-body img { order: 2; }
+.aim-body img.image-fit-contain { object-fit: contain; background: #fff; }
+.aim-body .image-right { order: 2; }
 .aim-text h2 { margin-top: 0; border: 0; padding: 0; }
 .aim-text p { margin: 0 0 .75rem; }
 .aim-meta { margin: .6rem 0 0; font-size: .95rem; }
@@ -109,17 +149,20 @@ h3 { font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spac
 
 /* ---------- CV ---------- */
 .cv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin-bottom: 1.5rem; }
+.page-title { text-align: left; }
 .button { display: inline-block; padding: .6rem 1.2rem; border-radius: var(--radius); background: var(--accent); color: #fff; font-weight: 600; text-decoration: none; border: 1px solid var(--accent); }
 .button:hover { background: var(--accent-dark); color: #fff; }
 .button-secondary { background: transparent; color: var(--accent); }
 .button-secondary:hover { background: var(--accent-light); color: var(--accent-dark); }
-.cv-embed { width: 100%; height: 85vh; min-height: 600px; border: 1px solid var(--border); border-radius: var(--radius); }
+.cv-embed { width: 60vw; height: 95vh; min-height: 700px; margin: 0 0 0 -1.25rem; border: 1px solid var(--border); border-radius: var(--radius); }
 
 .hero > *, .aim-body > *, .teaching-intro > * { min-width: 0; }
 
 /* ---------- Cards: status / client ---------- */
 .aim-text h2 { font-weight: 600; }
 .aim-client { margin: -.25rem 0 .75rem !important; color: var(--muted); font-weight: 500; font-size: .95rem; }
+.aim-image { margin: 0; }
+.image-source { margin: .35rem 0 0; color: var(--muted); font-size: .8rem; }
 .status { display: inline-block; margin-bottom: .5rem; padding: .1rem .6rem; border-radius: 999px; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; background: var(--border); color: var(--muted); }
 .status-ongoing { background: var(--accent-light); color: var(--accent-dark); }
 
@@ -133,6 +176,6 @@ h3 { font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spac
   .aim:nth-of-type(even) .aim-body img { order: 0; }
   .headshot { width: 200px; }
   .hero-text h1 { font-size: 1.9rem; }
-  .page-title { font-size: 2rem; }
+  .page-title { font-size: 2.35rem; }
   .cv-embed { height: 70vh; min-height: 400px; }
 }

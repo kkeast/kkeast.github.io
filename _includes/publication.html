@@ -11,9 +11,9 @@
   {%- endfor -%}
 {%- endcapture -%}
 <li class="pub">
-  {{ authors }} ({{ include.pub.year }}).
+  {{ authors }}{% if include.pub.type != "submitted" %} ({{ include.pub.year }}){% endif %}.
   {% if include.pub.url %}<a href="{{ include.pub.url }}" target="_blank" rel="noopener">{{ include.pub.title }}</a>{% else %}{{ include.pub.title }}{% endif %}.
-  <em>{{ include.pub.journal }}</em>{% if include.pub.details %}, {{ include.pub.details }}{% endif %}.
+  {% if include.pub.journal %}<em>{{ include.pub.journal }}</em>{% if include.pub.details %}, {{ include.pub.details }}{% endif %}.{% elsif include.pub.details %}{{ include.pub.details }}.{% endif %}
   {% if include.pub.doi %}<a class="doi" href="https://doi.org/{{ include.pub.doi }}" target="_blank" rel="noopener">doi:{{ include.pub.doi }}</a>{% endif %}
   {% if include.pub.note %}<span class="pub-note">{{ include.pub.note }}</span>{% endif %}
 </li>

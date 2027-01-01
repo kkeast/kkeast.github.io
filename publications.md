@@ -7,13 +7,23 @@ title: Publications
 <p class="lede">Full list also available on
 {% if site.links.google_scholar != "" %}<a href="{{ site.links.google_scholar }}" target="_blank" rel="noopener">Google Scholar</a>{% endif %}
 and <a href="{{ site.links.orcid }}" target="_blank" rel="noopener">ORCID</a>.
-<strong>Bold</strong> indicates {{ site.author.name }}.</p>
+<br><strong>Bold</strong> indicates {{ site.author.name }} (formerly Kelsey Leigh Kinderknecht).</p>
 
 {% assign all = site.data.publications %}
 {% assign peer = all | where: "type", "peer-reviewed" %}
 {% assign first = peer | where: "first_author", true %}
 {% assign coauthor = peer | where_exp: "p", "p.first_author != true" %}
-{% assign other = all | where_exp: "p", "p.type != 'peer-reviewed'" %}
+{% assign conference = all | where: "type", "conference" %}
+{% assign reports = all | where: "type", "report" %}
+{% assign abstracts = all | where: "type", "abstract" %}
+{% assign other = conference | concat: reports | concat: abstracts %}
+{% assign submitted = all | where: "type", "submitted" %}
+
+
+{% if submitted.size > 0 %}
+<h2>Under Review</h2>
+{% include pub-list.html pubs=submitted %}
+{% endif %}
 
 <h2>Peer-Reviewed Publications</h2>
 
