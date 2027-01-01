@@ -2,6 +2,7 @@
 layout: default
 title: Curriculum Vitae
 permalink: /cv/
+description: "Curriculum vitae for Kelsey Kinderknecht East, public health nutrition researcher, educator, and registered dietitian nutritionist."
 # ✏️ To update: replace assets/cv.pdf with your new file (same name) and change this date.
 pdf: /assets/cv.pdf
 ---

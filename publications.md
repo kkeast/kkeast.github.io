@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Publications
+description: "Publications and under-review research by Kelsey Kinderknecht East in public health nutrition, food security, diet quality, and health."
 ---
 
 <!-- Publications are listed in _data/publications.yml — this page sorts and groups them automatically. -->

@@ -62,6 +62,13 @@ markdown: kramdown
 permalink: pretty
 plugins:
   - jekyll-seo-tag
+  - jekyll-sitemap
+social:
+  name: "Kelsey Kinderknecht East"
+  links:
+    - "https://www.linkedin.com/in/kelseykinderknechteast/"
+    - "https://scholar.google.com/citations?user=uV391awAAAAJ"
+    - "https://orcid.org/0000-0001-7899-0030"
 exclude:
   - README.md
   - Gemfile

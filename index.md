@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Home
+title: "Kelsey Kinderknecht East, PhD, MPH, RDN"
+description: "Public health nutrition researcher, social scientist, and registered dietitian nutritionist studying food security, diet quality, eating behaviors, and health."
 hide_title: true
 photo: /assets/img/headshot.jpg
 ---

@@ -2,6 +2,7 @@
 layout: default
 title: Clinical Practice
 permalink: /clinical/
+description: "Virtual nutrition counseling by Kelsey Kinderknecht East, RDN, through Nourish."
 # ✏️ Credentials line shown under the title
 credentials: "Registered Dietitian Nutritionist (RDN)"
 ---

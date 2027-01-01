@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Teaching
+description: "Teaching in nutrition science, public health, research methods, and nutrition education."
 ---
 
 <div markdown="1">

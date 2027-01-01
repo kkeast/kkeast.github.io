@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Consulting
+description: "Consulting projects in nutrition education, food security, health equity, and food assistance programs."
 ---
 
 <!-- Projects below come from _data/consulting.yml -->

@@ -4,6 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
+  <meta name="author" content="{{ site.author.name }}">
+  <meta property="og:image" content="{{ '/assets/img/headshot.jpg' | absolute_url }}">
+  <meta property="og:image:alt" content="Portrait of {{ site.author.name }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "{{ site.author.name }}",
+    "jobTitle": "{{ site.author.position }}",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "{{ site.author.institution }}"
+    },
+    "email": "mailto:{{ site.author.email }}",
+    "image": "{{ '/assets/img/headshot.jpg' | absolute_url }}",
+    "url": "{{ '/' | absolute_url }}",
+    "sameAs": [
+      "{{ site.links.google_scholar }}",
+      "{{ site.links.orcid }}",
+      "{{ site.links.linkedin }}"
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- Font: set by "font:" in _config.yml (don't edit here). -->

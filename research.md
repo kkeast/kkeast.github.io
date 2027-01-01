@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Research
+description: "Public health nutrition research on food assistance programs, implementation, food environments, diet quality, food security, and health."
 ---
 
 <!-- ✏️ Short introduction (Markdown). The research aims below come from _data/research.yml -->
